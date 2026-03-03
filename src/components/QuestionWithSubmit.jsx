@@ -24,7 +24,7 @@ export default function QuestionsWithSubmit() {
   }
 
   function submitit() {
-    console.log(myAnswers);
+    // console.log(myAnswers);
     let sum = 0;
     questions.forEach((question, index) => {
       if (question.correct == myAnswers[index]) {
@@ -47,7 +47,7 @@ export default function QuestionsWithSubmit() {
   const end = currentpage * perPageELements;
 
   let currentQuestions = questions.slice(start, end);
-  console.log(currentQuestions);
+  // console.log(currentQuestions);
 
   function handlePage(el) {
     setCurrentPage(el);
